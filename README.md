@@ -40,10 +40,14 @@ Unlike traditional magnetometers (e.g., hall effect or fluxgate) that use classi
     "Ghost Murmur" Technology: Recently, reports have highlighted a classified tool named "Ghost Murmur," developed by Lockheed Martin Skunk Works. It reportedly uses long-range quantum magnetometry to detect the magnetic signature of a human heartbeat from miles away, paired with AI to filter background noise.
 
 # Application Areas:
-        Defense & Surveillance: Detecting submarines' magnetic signatures from aircraft, locating underground bunkers, and identifying camouflaged weapons.
-        Rescue Operations: Finding lost personnel (such as downed airmen) in remote environments by detecting their bio-magnetic field.
-        Navigation: SandboxAQ's AQNav, for instance, provides unjammable navigation by comparing magnetic data against a map.
-    Advantage: These sensors can operate at room temperature (specifically NV-based sensors), unlike older, highly sensitive sensors (like SQUIDs) that require cryogenic cooling. 
+
+Defense & Surveillance: Detecting submarines' magnetic signatures from aircraft, locating underground bunkers, and identifying camouflaged weapons.
+
+Rescue Operations: Finding lost personnel (such as downed airmen) in remote environments by detecting their bio-magnetic field.
+
+Navigation: SandboxAQ's AQNav, for instance, provides unjammable navigation by comparing magnetic data against a map.
+
+Advantage: These sensors can operate at room temperature (specifically NV-based sensors), unlike older, highly sensitive sensors (like SQUIDs) that require cryogenic cooling. 
 
 # Challenges and Scientific Skepticism
 While the technology offers immense potential for security and defense, its reported ability to detect human heartbeats from "40 miles away" (as claimed in some reports regarding a US airman rescue in Iran) has been met with skepticism from some scientific experts, who suggest it falls outside conventional understanding of signal decay (which follows a
